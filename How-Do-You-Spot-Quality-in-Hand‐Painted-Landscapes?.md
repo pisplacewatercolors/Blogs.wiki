@@ -1,6 +1,6 @@
 ![How Do You Spot Quality in Hand-Painted Landscapes?](https://i.etsystatic.com/17728692/r/il/5b374f/2239630498/il_fullxfull.2239630498_lvgu.jpg)
 
-Art collectors often find themselves browsing galleries and online listings filled with original watercolor paintings for sale, but not every piece reflects the same level of craftsmanship. Landscape painting, especially in watercolor, demands both technical skill and artistic sensitivity. Learning to recognize quality in these works helps collectors make thoughtful and rewarding choices.
+Art collectors often find themselves browsing galleries and online listings filled with [original watercolor paintings for sale](https://pisplacewatercolors.com/), but not every piece reflects the same level of craftsmanship. Landscape painting, especially in watercolor, demands both technical skill and artistic sensitivity. Learning to recognize quality in these works helps collectors make thoughtful and rewarding choices.
 
 ## First Impressions Tell More Than You Think
 A high-quality landscape pulls the viewer in right away. It doesn’t just display scenery; it communicates a sense of place. The viewer should feel like they’ve been transported, not just shown a subject. Artists who can create atmosphere, depth, and emotion through watercolor demonstrate not only skill, but a clear creative vision.
